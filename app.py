@@ -25,6 +25,7 @@ def load_data():
     df["time"] = pd.to_datetime(df["time"])
     df = df.set_index("time")
     return df
+#CAMBIO PARA LA RAMA
     
 
 # Cargar datos
