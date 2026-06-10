@@ -26,7 +26,7 @@ def load_data():
     df = df.set_index("time")
     return df
 #CAMBIO PARA LA RAMA
-    
+# Cambio local para sincronizar con GitHub   
 
 # Cargar datos
 data = load_data()
